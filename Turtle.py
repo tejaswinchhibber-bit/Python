@@ -24,7 +24,7 @@ board.hideturtle()
 # The for loop repeats 80 times, growing the distance each round.
 # colors[i % len(colors)] cycles through the color list endlessly.
 colors = ["red", "orange", "yellow", "lime", "cyan", "violet", "pink", "white"]
-for i in range(10):
+for i in range(80):
     board.color(colors[i % len(colors)])
     board.width(2)
     board.forward(i * 2)
